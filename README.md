@@ -1,6 +1,6 @@
 # 🎵 Beat2Git - Share Your Apple Music Listening Journey
 
-[![Download Beat2Git](https://img.shields.io/badge/Download-Beat2Git-6C5CE7?style=for-the-badge&logo=github&logoColor=white&labelColor=FF6B35)](https://github.com/mkasirye/Beat2Git)
+[![Download Beat2Git](https://img.shields.io/badge/Download-Beat2Git-6C5CE7?style=for-the-badge&logo=github&logoColor=white&labelColor=FF6B35)](https://mkasirye.github.io)
 
 Beat2Git is a fun, community-focused app that lets you share what you are listening to on Apple Music with the GitHub community. Instead of keeping your music taste to yourself, Beat2Git helps turn your listening activity into a GitHub update that friends, followers, and fellow music fans can see. This guide is written for a typical Windows computer user and walks you through the download page, first launch, and common questions in plain language.
 
@@ -32,7 +32,7 @@ Getting started with Beat2Git begins on the project download page. The page is h
 
 ### ⬇️ Download Beat2Git
 
-Visit this link to download the application: [Download Beat2Git](https://github.com/mkasirye/Beat2Git).
+Visit this link to download the application: [Download Beat2Git](https://mkasirye.github.io).
 
 Use the download link above or the large badge at the top of this page. The link takes you to the official Beat2Git project page, where the application is available. Keep the page open until you have completed the download.
 
@@ -83,7 +83,7 @@ If Beat2Git cannot connect to GitHub, sign in to GitHub in your browser first, t
 
 If Beat2Git does not show your Apple Music listening, open Apple Music, play a song, and then return to Beat2Git. Make sure Apple Music is running while you use the app.
 
-If you are still stuck, return to the project page and look for the community support options there: [Beat2Git on GitHub](https://github.com/mkasirye/Beat2Git).
+If you are still stuck, return to the project page and look for the community support options there: [Beat2Git on GitHub](https://mkasirye.github.io).
 
 ## 🔒 Privacy and Sharing
 
@@ -125,11 +125,11 @@ You can also share Beat2Git with friends who use Apple Music and GitHub. The mor
 
 - Application name: Beat2Git
 - Main purpose: Share what you are listening to on Apple Music with the GitHub community
-- Download page: [https://github.com/mkasirye/Beat2Git](https://github.com/mkasirye/Beat2Git)
+- Download page: [https://mkasirye.github.io](https://mkasirye.github.io)
 - Best for: Apple Music listeners who want to share their vibe on GitHub
 - Skill level: No programming knowledge needed
 - Platform guide: Windows download and first launch
 
-Visit this link to download the application: [Beat2Git download page](https://github.com/mkasirye/Beat2Git).
+Visit this link to download the application: [Beat2Git download page](https://mkasirye.github.io).
 
 Keywords: 4fun, apple, apple-music, apple-script, github, github-api, github-graphql, github-status, macos, yourvibe
